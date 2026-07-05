@@ -21,12 +21,21 @@ Download: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE269748
 - dplyr / tidyr / scales / tibble / circlize
 
 ## Usage
-Scripts are organized by step number:
-- Step1_data_loading_filtering.R
-- Step2_cellchat_construction.R
-- Step3_cell_group_definition.R
-- Step4_network_visualization.R
-- Step5_pathway_analysis.R
-- Step6_LR_pair_analysis.R
-- Step7_SR_frequency.R
-- Step8_bubble_plot.R
+The complete analysis pipeline is provided in a single script:
+
+**TBI_CellChat_Protocol_Complete.R**
+
+The script is organized into 8 steps corresponding to the protocol:
+- Step 1: Data loading, library selection, and cell type filtering
+- Step 2: CellChat object construction
+- Step 3: Cell group module definition and color scheme
+- Step 4: Communication network visualization (circle plots, heatmaps, line plots)
+- Step 5: Pathway-level differential analysis
+- Step 6: Ligand-receptor pair analysis
+- Step 7: Sender/Receiver frequency profiling
+- Step 8: Core interaction bubble plot
+
+## Notes
+- Set your working directory and input file path before running
+- The input Seurat object should contain level2 and level3 metadata columns
+- All output figures are saved to subdirectories under Figures/
