@@ -1,0 +1,7 @@
+/data/
+/work/
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+.ipynb_checkpoints/
