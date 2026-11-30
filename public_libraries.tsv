@@ -1,0 +1,10 @@
+library_directory	geo_sample	time_point
+24_hours_male_Naive_replicate_1	GSM8326333	D0
+24_hours_male_Naive_replicate_2	GSM8326336	D0
+24_hours_male_Naive_replicate_3	GSM8326338	D0
+24_hours_male_CCI_1	GSM8326332	D1
+24_hours_male_CCI_2	GSM8326334	D1
+7_day_male_CCI_replicate_1	GSM8326363	D7
+7_day_male_CCI_replicate_3	GSM8326365	D7
+6_month_male_CCI_replicate_1	GSM8326359	M6
+6_month_male_CCI_replicate_2	GSM8326360	M6
